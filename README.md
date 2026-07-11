@@ -36,7 +36,7 @@ Hover any badge for **Trust** / **Block** buttons that add the domain to your pe
 2. Click **Load Temporary Add-on…**
 3. Select `notel-firefox.zip` (or the `manifest.json` inside the folder)
 
-Temporary add-ons unload when Firefox restarts. For a permanent install, the zip needs to be signed by Mozilla — submit it at https://addons.mozilla.org (self-distribution signing is free), or use Firefox Developer Edition with `xpinstall.signatures.required` set to `false`.
+Temporary add-ons unload when Firefox restarts. This extension has been submitted to Firefox for approval and inclusion in addons.mozilla.org
 
 ## File layout
 
