@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <img src="../icons/icon32.png" alt="" width="20" height="20" />
+    <h1>Notel</h1>
+    <span class="tagline">No fake hotel sites</span>
+  </header>
+
+  <section>
+    <h2>Known scam &amp; flagged sites</h2>
+    <div class="radio-group" id="flaggedAction">
+      <label><input type="radio" name="flaggedAction" value="hide" /> Hide (with a "show" stub)</label>
+      <label><input type="radio" name="flaggedAction" value="dim" /> Dim + warning badge</label>
+      <label><input type="radio" name="flaggedAction" value="label" /> Warning badge only</label>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other results</h2>
+    <label class="check"><input type="checkbox" id="dimOtas" /> Dim major booking sites (Booking, Expedia…)</label>
+    <label class="check"><input type="checkbox" id="markSuspect" /> Badge mixed-reputation resellers</label>
+    <label class="check"><input type="checkbox" id="heuristics" /> Flag suspicious domain names (heuristics)</label>
+  </section>
+
+  <section>
+    <h2>Always allow</h2>
+    <textarea id="allowlist" rows="3" placeholder="one domain per line, e.g. booking.com"></textarea>
+  </section>
+
+  <section>
+    <h2>Always filter</h2>
+    <textarea id="blocklist" rows="3" placeholder="one domain per line"></textarea>
+  </section>
+
+  <footer>
+    <span id="status"></span>
+    <span class="hint">Changes apply to open Google tabs instantly.</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
